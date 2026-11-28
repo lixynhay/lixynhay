@@ -7,46 +7,106 @@
 ╚══════╝ ╚═╝    ╚═╝       ╚═╝    ╚═╝  ╚═══╝ ╚═╝  ╚═╝ ╚═╝  ╚═╝    ╚═╝
 ```
 
-`16 y/o` · `os simulation` · `local ai` · `automation`
+<p align="center">
+  <code>16 y/o</code> · <code>os simulation</code> · <code>local ai</code> · <code>automation</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/lixynhay">
+    <img src="https://komarev.com/ghpvc/?username=lixynhay&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS" alt="profile views" />
+  </a>
+  <img src="https://img.shields.io/badge/status-building-9ECE6A?style=for-the-badge&label=%24" alt="status" />
+</p>
 
 ---
 
 ### `$ whoami`
 
-16 y/o. Building systems, not just scripts.
-Focused on OS simulation, local AI infrastructure, and automation.
+```txt
+> 16 y/o. Building systems, not just scripts.
+> Focused on OS simulation, local AI infrastructure, and automation.
+> I like the layers everyone else skips: schedulers, filesystems, package managers.
+```
 
-### `$ stack`
-
-**languages**
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB)
-![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25)
-
-**tools**
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
-
-**ai / ml**
-![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C)
-![Transformers](https://img.shields.io/badge/Transformers-0d1117?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![Local LLMs](https://img.shields.io/badge/Local_LLMs-0d1117?style=flat-square&logo=ollama&logoColor=FFFFFF)
-
-**interests**
-![Systems Programming](https://img.shields.io/badge/Systems_Programming-0d1117?style=flat-square&logo=gnometerminal&logoColor=7AA2F7)
-
-### `$ projects`
-
-**[pyos](https://github.com/lixynhay/pyos)** — Unix-like OS simulator in Python: virtual filesystem, tick-based scheduler, shell with pipes and job control, `.pkg.json` package manager, snapshot persistence.
-
-**[pyos-packages](https://github.com/lixynhay/pyos-packages)** — Package repository for pyos: `.pkg.json` manifests plus the `index.json` generator that pyos installs from.
-
-### `$ stats`
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=lixynhay&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=7AA2F7&icon_color=7AA2F7&text_color=C0CAF5" /> <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lixynhay&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5" />
-
-<img height="150" src="https://streak-stats.demolab.com?user=lixynhay&hide_border=true&theme=tokyonight&background=0D1117&stroke=7AA2F7&ring=7AA2F7&fire=FF9E64&currStreakLabel=7AA2F7&sideLabels=C0CAF5&dates=C0CAF5" />
+**now:** designing a Unix-like kernel-in-python — process model, VFS, shell semantics — and the packaging layer around it.
 
 ---
 
-`Compiling reality...█`
+### `$ stack`
+
+| layer       | tools |
+| ----------- | ----- |
+| **languages** | ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25) |
+| **systems**   | ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032) ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED) |
+| **ai / ml**   | ![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![Transformers](https://img.shields.io/badge/Transformers-0d1117?style=flat-square&logo=huggingface&logoColor=FFD21E) ![Local LLMs](https://img.shields.io/badge/Local_LLMs-0d1117?style=flat-square&logo=ollama&logoColor=FFFFFF) |
+| **interests** | ![Systems Programming](https://img.shields.io/badge/Systems_Programming-0d1117?style=flat-square&logo=gnometerminal&logoColor=7AA2F7) |
+
+---
+
+### `$ projects`
+
+<table>
+<tr>
+<td width="50%">
+
+#### **[pyos](https://github.com/lixynhay/pyos)**
+
+Unix-like OS simulator written in Python.
+
+- virtual filesystem with path resolution & permissions
+- tick-based scheduler with process states
+- shell with pipes, redirection and job control
+- `.pkg.json` package manager
+- snapshot persistence — full state in / out
+
+</td>
+<td width="50%">
+
+#### **[pyos-packages](https://github.com/lixynhay/pyos-packages)**
+
+Package repository for pyos.
+
+- `.pkg.json` manifests for every package
+- `index.json` generator that pyos installs from
+- versioned, resolvable dependency metadata
+
+</td>
+</tr>
+</table>
+
+---
+
+### `$ activity`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lixynhay&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=7AA2F7&icon_color=7AA2F7&text_color=C0CAF5" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lixynhay&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5" />
+</p>
+
+<p align="center">
+  <img height="150" src="https://streak-stats.demolab.com?user=lixynhay&hide_border=true&theme=tokyonight&background=0D1117&stroke=7AA2F7&ring=FF9E64&fire=FF9E64&currStreakLabel=7AA2F7&sideLabels=C0CAF5&dates=C0CAF5" />
+  <img height="150" src="https://github-profile-trophy.vercel.app/?username=lixynhay&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=6" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lixynhay&theme=tokyonight&bg_color=0D1117&color=C0CAF5&line=7AA2F7&point=FF9E64&radius=16&hide_border=true" alt="activity graph" />
+</p>
+
+---
+
+### `$ contact`
+
+<p align="center">
+  <a href="https://github.com/lixynhay">
+    <img src="https://img.shields.io/badge/github-lixynhay-0d1117?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="github" />
+  </a>
+  <a href="https://github.com/lixynhay/pyos">
+    <img src="https://img.shields.io/badge/read the source-pyos-0d1117?style=for-the-badge&logo=python&logoColor=7AA2F7" alt="pyos" />
+  </a>
+</p>
+
+---
+
+```txt
+$ Compiling reality...█
+```
