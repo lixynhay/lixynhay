@@ -15,10 +15,21 @@
 ```
 
 <p align="center">
+  <a href="https://github.com/lixynhay?tab=followers">
+    <img src="https://img.shields.io/github/followers/lixynhay?style=for-the-badge&label=followers&color=7AA2F7" alt="followers" />
+  </a>
+  <img src="https://img.shields.io/github/stars/lixynhay/pyos?style=for-the-badge&label=pyos+stars&color=9ECE6A" alt="pyos stars" />
+  <img src="https://img.shields.io/github/last-commit/lixynhay/lixynhay?style=for-the-badge&label=last+commit&color=BB9AF7" alt="last commit" />
+</p>
+
+<p align="center">
   <a href="https://github.com/lixynhay">
     <img src="https://komarev.com/ghpvc/?username=lixynhay&style=for-the-badge&color=7AA2F7&label=PROFILE+VIEWS" alt="profile views" />
   </a>
   <img src="https://img.shields.io/badge/status-building-9ECE6A?style=for-the-badge&label=%24" alt="status" />
+  <a href="https://github.com/lixynhay?tab=followers">
+    <img src="https://img.shields.io/badge/follow-@lixynhay-0d1117?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="follow" />
+  </a>
 </p>
 
 ---
@@ -52,7 +63,7 @@
 <tr>
 <td width="50%">
 
-#### **[pyos](https://github.com/lixynhay/pyos)**
+[![pyos](https://github-readme-stats.vercel.app/api/pin/?username=lixynhay&repo=pyos&show_owner=true&theme=tokyonight&bg_color=0D1117&hide_border=true&title_color=7AA2F7&icon_color=7AA2F7&text_color=C0CAF5&description_line_count=2)](https://github.com/lixynhay/pyos)
 
 Unix-like OS simulator written in Python.
 
@@ -65,7 +76,7 @@ Unix-like OS simulator written in Python.
 </td>
 <td width="50%">
 
-#### **[pyos-packages](https://github.com/lixynhay/pyos-packages)**
+[![pyos-packages](https://github-readme-stats.vercel.app/api/pin/?username=lixynhay&repo=pyos-packages&show_owner=true&theme=tokyonight&bg_color=0D1117&hide_border=true&title_color=7AA2F7&icon_color=7AA2F7&text_color=C0CAF5&description_line_count=2)](https://github.com/lixynhay/pyos-packages)
 
 Package repository for pyos.
 
@@ -79,10 +90,31 @@ Package repository for pyos.
 
 ---
 
-### `$ activity`
+### `$ recent activity`
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<sub>_auto-updated by [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme) every hour — issues, pull requests, comments and releases from all repos_</sub>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lixynhay&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=7AA2F7&icon_color=7AA2F7&text_color=C0CAF5" />
+  <img src="https://ghchart.rshah.org/7AA2F7/lixynhay" alt="contribution calendar" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lixynhay/lixynhay/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lixynhay/lixynhay/output/github-snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/lixynhay/lixynhay/output/github-snake-dark.svg" alt="contribution snake" height="170" />
+  </picture>
+</p>
+
+---
+
+### `$ stats`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lixynhay&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=7AA2F7&icon_color=7AA2F7&text_color=C0CAF5" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lixynhay&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5" />
 </p>
 
@@ -104,7 +136,13 @@ Package repository for pyos.
     <img src="https://img.shields.io/badge/github-lixynhay-0d1117?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="github" />
   </a>
   <a href="https://github.com/lixynhay/pyos">
-    <img src="https://img.shields.io/badge/read the source-pyos-0d1117?style=for-the-badge&logo=python&logoColor=7AA2F7" alt="pyos" />
+    <img src="https://img.shields.io/badge/read%20the%20source-pyos-0d1117?style=for-the-badge&logo=python&logoColor=7AA2F7" alt="pyos" />
+  </a>
+  <a href="https://github.com/lixynhay/pyos-packages">
+    <img src="https://img.shields.io/badge/browse-pyos%20packages-0d1117?style=for-the-badge&logo=pypi&logoColor=9ECE6A" alt="pyos-packages" />
+  </a>
+  <a href="https://github.com/lixynhay?tab=repositories">
+    <img src="https://img.shields.io/badge/all%20repos-lixynhay-0d1117?style=for-the-badge&logo=github&logoColor=7AA2F7" alt="repositories" />
   </a>
 </p>
 
