@@ -42,7 +42,7 @@
 > I like the layers everyone else skips: schedulers, filesystems, package managers.
 ```
 
-**now:** designing a Unix-like kernel-in-python — process model, VFS, shell semantics — and the packaging layer around it.
+**now:** shipping **[StormLab](https://github.com/lixynhay/StormLab)** (SPC-standard Skew-T + AI storm briefings) · building **[mcp-ocapi](https://github.com/lixynhay/mcp-ocapi)**, an MCP server for OpenComputers · growing **[me-control](https://github.com/lixynhay/me-control)** (135 commits of Lua) · pyos packaging layer.
 
 ---
 
@@ -50,7 +50,7 @@
 
 | layer       | tools |
 | ----------- | ----- |
-| **languages** | ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25) |
+| **languages** | ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25) ![Lua](https://img.shields.io/badge/Lua-0d1117?style=flat-square&logo=lua&logoColor=2C2D72) |
 | **systems**   | ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032) ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED) |
 | **ai / ml**   | ![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![Transformers](https://img.shields.io/badge/Transformers-0d1117?style=flat-square&logo=huggingface&logoColor=FFD21E) ![Local LLMs](https://img.shields.io/badge/Local_LLMs-0d1117?style=flat-square&logo=ollama&logoColor=FFFFFF) |
 | **interests** | ![Systems Programming](https://img.shields.io/badge/Systems_Programming-0d1117?style=flat-square&logo=gnometerminal&logoColor=7AA2F7) |
@@ -87,6 +87,22 @@ Package repository for pyos.
 </td>
 </tr>
 </table>
+
+---
+
+### `$ repos`
+
+<sub>full index — ★ and dates below are fetched live from the GitHub API</sub>
+
+| repo | what it is | lang | stars | last push |
+| :-- | :-- | :-- | :-- | :-- |
+| **[StormLab](https://github.com/lixynhay/StormLab)** | 🌩 Telegram bot — Skew-T Log-P, SPC convective indices, AI storm briefings | `Python` | ![](https://img.shields.io/github/stars/lixynhay/StormLab?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/StormLab?style=flat-square&color=0d1117) |
+| **[mcp-ocapi](https://github.com/lixynhay/mcp-ocapi)** | MCP server — offline OpenComputers / OpenPeripheral API docs + error linter | `Python` | ![](https://img.shields.io/github/stars/lixynhay/mcp-ocapi?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/mcp-ocapi?style=flat-square&color=0d1117) |
+| **[me-control](https://github.com/lixynhay/me-control)** | Applied Energistics 2 ME-network panel for OpenComputers | `Lua` | ![](https://img.shields.io/github/stars/lixynhay/me-control?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/me-control?style=flat-square&color=0d1117) |
+| **[pyos](https://github.com/lixynhay/pyos)** | Unix-like OS simulator — VFS, tick scheduler, shell, packages, snapshots | `Python` | ![](https://img.shields.io/github/stars/lixynhay/pyos?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/pyos?style=flat-square&color=0d1117) |
+| **[pyos-packages](https://github.com/lixynhay/pyos-packages)** | package repo + `index.json` generator for pyos | `Python` | ![](https://img.shields.io/github/stars/lixynhay/pyos-packages?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/pyos-packages?style=flat-square&color=0d1117) |
+| ↱ **[2D-Weather-Sandbox](https://github.com/lixynhay/2D-Weather-Sandbox)** | fork — realtime 2D simulation of Earth's troposphere | `JS · GLSL` | ![](https://img.shields.io/github/stars/lixynhay/2D-Weather-Sandbox?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/2D-Weather-Sandbox?style=flat-square&color=0d1117) |
+| ⧉ **[lixynhay](https://github.com/lixynhay/lixynhay)** | profile readme — you are here | `md` | ![](https://img.shields.io/github/stars/lixynhay/lixynhay?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/lixynhay?style=flat-square&color=0d1117) |
 
 ---
 
