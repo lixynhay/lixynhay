@@ -42,7 +42,7 @@
 > I like the layers everyone else skips: schedulers, filesystems, package managers.
 ```
 
-**now:** shipping **[StormLab](https://github.com/lixynhay/StormLab)** (SPC-standard Skew-T + AI storm briefings) · building **[mcp-ocapi](https://github.com/lixynhay/mcp-ocapi)**, an MCP server for OpenComputers · growing **[me-control](https://github.com/lixynhay/me-control)** (135 commits of Lua) · pyos packaging layer.
+**now:** shipping building **[mcp-ocapi](https://github.com/lixynhay/mcp-ocapi)**, an MCP server for OpenComputers · growing **[me-control](https://github.com/lixynhay/me-control)** (135 commits of Lua) · pyos packaging layer.
 
 ---
 
@@ -96,7 +96,6 @@ Package repository for pyos.
 
 | repo | what it is | lang | stars | last push |
 | :-- | :-- | :-- | :-- | :-- |
-| **[StormLab](https://github.com/lixynhay/StormLab)** | 🌩 Telegram bot — Skew-T Log-P, SPC convective indices, AI storm briefings | `Python` | ![](https://img.shields.io/github/stars/lixynhay/StormLab?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/StormLab?style=flat-square&color=0d1117) |
 | **[mcp-ocapi](https://github.com/lixynhay/mcp-ocapi)** | MCP server — offline OpenComputers / OpenPeripheral API docs + error linter | `Python` | ![](https://img.shields.io/github/stars/lixynhay/mcp-ocapi?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/mcp-ocapi?style=flat-square&color=0d1117) |
 | **[me-control](https://github.com/lixynhay/me-control)** | Applied Energistics 2 ME-network panel for OpenComputers | `Lua` | ![](https://img.shields.io/github/stars/lixynhay/me-control?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/me-control?style=flat-square&color=0d1117) |
 | **[pyos](https://github.com/lixynhay/pyos)** | Unix-like OS simulator — VFS, tick scheduler, shell, packages, snapshots | `Python` | ![](https://img.shields.io/github/stars/lixynhay/pyos?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/pyos?style=flat-square&color=0d1117) |
@@ -105,17 +104,6 @@ Package repository for pyos.
 | ⧉ **[lixynhay](https://github.com/lixynhay/lixynhay)** | profile readme — you are here | `md` | ![](https://img.shields.io/github/stars/lixynhay/lixynhay?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/lixynhay?style=flat-square&color=0d1117) |
 
 ---
-
-### `$ recent activity`
-
-<!--START_SECTION:activity-->
-1. ❌ Closed PR [#15](https://github.com/lixynhay/StormLab/pull/15) in [lixynhay/StormLab](https://github.com/lixynhay/StormLab)
-2. ❌ Closed PR [#14](https://github.com/lixynhay/StormLab/pull/14) in [lixynhay/StormLab](https://github.com/lixynhay/StormLab)
-3. ❌ Closed PR [#13](https://github.com/lixynhay/StormLab/pull/13) in [lixynhay/StormLab](https://github.com/lixynhay/StormLab)
-4. ❌ Closed PR [#16](https://github.com/lixynhay/StormLab/pull/16) in [lixynhay/StormLab](https://github.com/lixynhay/StormLab)
-5. ❌ Closed PR [#17](https://github.com/lixynhay/StormLab/pull/17) in [lixynhay/StormLab](https://github.com/lixynhay/StormLab)
-6. 🎉 Merged PR [#7](https://github.com/lixynhay/StormLab/pull/7) in [lixynhay/StormLab](https://github.com/lixynhay/StormLab)
-<!--END_SECTION:activity-->
 
 <sub>_auto-updated by [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme) every hour — issues, pull requests, comments and releases from all repos_</sub>
 
