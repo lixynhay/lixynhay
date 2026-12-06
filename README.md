@@ -38,11 +38,11 @@
 
 ```txt
 > 16 y/o. Building systems, not just scripts.
-> Focused on OS simulation, local AI infrastructure, and automation.
-> I like the layers everyone else skips: schedulers, filesystems, package managers.
+> Focused on OS simulation, local AI infrastructure, automation, and wireless/systems security tooling.
+> I like the layers everyone else skips: schedulers, filesystems, package managers, network stacks.
 ```
 
-**now:** shipping building **[mcp-ocapi](https://github.com/lixynhay/mcp-ocapi)**, an MCP server for OpenComputers · growing **[me-control](https://github.com/lixynhay/me-control)** (135 commits of Lua) · pyos packaging layer.
+**now:** building **[wifi-lab](https://github.com/lixynhay/wifi-lab)**, a Rust CLI + egui GUI for managing a USB/IP Wi-Fi testbed (Hyper-V guest, aircrack-ng suite, live scanner) · shipping **[mcp-ocapi](https://github.com/lixynhay/mcp-ocapi)**, an MCP server for OpenComputers · growing **[me-control](https://github.com/lixynhay/me-control)** (135 commits of Lua) · pyos packaging layer.
 
 ---
 
@@ -50,9 +50,10 @@
 
 | layer       | tools |
 | ----------- | ----- |
-| **languages** | ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25) ![Lua](https://img.shields.io/badge/Lua-0d1117?style=flat-square&logo=lua&logoColor=2C2D72) |
+| **languages** | ![Rust](https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=F74C00) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25) ![Lua](https://img.shields.io/badge/Lua-0d1117?style=flat-square&logo=lua&logoColor=2C2D72) |
 | **systems**   | ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032) ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED) |
 | **ai / ml**   | ![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![Transformers](https://img.shields.io/badge/Transformers-0d1117?style=flat-square&logo=huggingface&logoColor=FFD21E) ![Local LLMs](https://img.shields.io/badge/Local_LLMs-0d1117?style=flat-square&logo=ollama&logoColor=FFFFFF) |
+| **security / wireless** | ![aircrack-ng](https://img.shields.io/badge/aircrack--ng-0d1117?style=flat-square&logo=linux&logoColor=7AA2F7) ![USB/IP](https://img.shields.io/badge/USB%2FIP-0d1117?style=flat-square&logo=usb&logoColor=9ECE6A) ![egui](https://img.shields.io/badge/egui-0d1117?style=flat-square&logo=rust&logoColor=F74C00) |
 | **interests** | ![Systems Programming](https://img.shields.io/badge/Systems_Programming-0d1117?style=flat-square&logo=gnometerminal&logoColor=7AA2F7) |
 
 ---
@@ -86,6 +87,20 @@ Package repository for pyos.
 
 </td>
 </tr>
+<tr>
+<td width="100%" colspan="2">
+
+[![wifi-lab](https://github-readme-stats.vercel.app/api/pin/?username=lixynhay&repo=wifi-lab&show_owner=true&theme=tokyonight&bg_color=0D1117&hide_border=true&title_color=7AA2F7&icon_color=7AA2F7&text_color=C0CAF5&description_line_count=2)](https://github.com/lixynhay/wifi-lab)
+
+Rust CLI + egui GUI for a local USB/IP Wi-Fi testbed (Hyper-V guest).
+
+- USB/IP attach, monitor-mode switch, MAC/channel/TX-power control
+- live `airodump-ng` CSV scanner — AP/client tables, click-to-copy
+- first-run onboarding wizard — autodetect bridge iface, check/install deps
+- shared `lib.rs` core driving both the CLI and the Material-styled GUI
+
+</td>
+</tr>
 </table>
 
 ---
@@ -96,6 +111,7 @@ Package repository for pyos.
 
 | repo | what it is | lang | stars | last push |
 | :-- | :-- | :-- | :-- | :-- |
+| **[wifi-lab](https://github.com/lixynhay/wifi-lab)** | Rust CLI + egui GUI for a USB/IP Wi-Fi testbed — monitor mode, live scanner, onboarding wizard | `Rust` | ![](https://img.shields.io/github/stars/lixynhay/wifi-lab?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/wifi-lab?style=flat-square&color=0d1117) |
 | **[mcp-ocapi](https://github.com/lixynhay/mcp-ocapi)** | MCP server — offline OpenComputers / OpenPeripheral API docs + error linter | `Python` | ![](https://img.shields.io/github/stars/lixynhay/mcp-ocapi?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/mcp-ocapi?style=flat-square&color=0d1117) |
 | **[me-control](https://github.com/lixynhay/me-control)** | Applied Energistics 2 ME-network panel for OpenComputers | `Lua` | ![](https://img.shields.io/github/stars/lixynhay/me-control?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/me-control?style=flat-square&color=0d1117) |
 | **[pyos](https://github.com/lixynhay/pyos)** | Unix-like OS simulator — VFS, tick scheduler, shell, packages, snapshots | `Python` | ![](https://img.shields.io/github/stars/lixynhay/pyos?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/pyos?style=flat-square&color=0d1117) |
