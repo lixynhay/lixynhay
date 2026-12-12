@@ -105,20 +105,6 @@ Fork — Android remote administration tool, server rewritten from scratch.
 
 </td>
 </tr>
-<tr>
-<td width="100%" colspan="2">
-
-[![2D-Weather-Sandbox](https://github-readme-stats.vercel.app/api/pin/?username=lixynhay&repo=2D-Weather-Sandbox&show_owner=true&theme=tokyonight&bg_color=0D1117&hide_border=true&title_color=7AA2F7&icon_color=7AA2F7&text_color=C0CAF5&description_line_count=2)](https://github.com/lixynhay/2D-Weather-Sandbox)
-
-Fork — realtime 2D simulation of Earth's troposphere (WebGL2), plus a measured GPU performance pass.
-
-- async readback (PBO + fence): 11.7 ms → **0.14 ms**; lightning readback −10 pipeline stalls/frame
-- fused MRT passes (curl+vorticity, pressure+lighting) — 70 → **50** draw calls, bit-identical output
-- precipitation physics + spatial-hash inspector: 5.06 → **2.18 ms**/frame
-- measured: **86.6 fps** calm, **67.6 fps** heavy rain at 3000×300
-
-</td>
-</tr>
 </table>
 
 ---
@@ -132,7 +118,6 @@ Fork — realtime 2D simulation of Earth's troposphere (WebGL2), plus a measured
 | ⛯ **[flop_trinket-mi_kernel](https://github.com/lixynhay/flop_trinket-mi_kernel)** | fork — NetHunter Linux 4.14.357 kernel: mac80211/WCN3990 injection, KSU Next + SUSFS, USB gadget, Docker | `C` | ![](https://img.shields.io/github/stars/lixynhay/flop_trinket-mi_kernel?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/flop_trinket-mi_kernel?style=flat-square&color=0d1117) |
 | **[wifi-lab](https://github.com/lixynhay/wifi-lab)** | Rust CLI + egui GUI for a USB/IP Wi-Fi testbed — monitor mode, live scanner, onboarding wizard | `Rust` | ![](https://img.shields.io/github/stars/lixynhay/wifi-lab?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/wifi-lab?style=flat-square&color=0d1117) |
 | ↱ **[AhMyth](https://github.com/lixynhay/AhMyth)** | fork — Android RAT; this branch rewrites the server on Tauri 2 + React and modernizes the payload | `Smali · Rust` | ![](https://img.shields.io/github/stars/lixynhay/AhMyth?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/AhMyth?style=flat-square&color=0d1117) |
-| ↱ **[2D-Weather-Sandbox](https://github.com/lixynhay/2D-Weather-Sandbox)** | fork — realtime 2D troposphere simulation + a measured GPU performance pass | `JS · GLSL` | ![](https://img.shields.io/github/stars/lixynhay/2D-Weather-Sandbox?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/2D-Weather-Sandbox?style=flat-square&color=0d1117) |
 | ⧉ **[lixynhay](https://github.com/lixynhay/lixynhay)** | profile readme — you are here | `md` | ![](https://img.shields.io/github/stars/lixynhay/lixynhay?style=flat-square&color=0d1117) | ![](https://img.shields.io/github/last-commit/lixynhay/lixynhay?style=flat-square&color=0d1117) |
 
 ---
