@@ -127,6 +127,8 @@ Fork — Android remote administration tool, server rewritten from scratch.
 <sub>written by [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme) every hour — issues, pull requests, comments and releases from all repos</sub>
 
 <!--START_SECTION:activity-->
+1. 🚀 Published release [AhMyth v2.0.0 — Tauri 2 rewrite](https://github.com/lixynhay/AhMyth/releases/tag/v2.0.0) in [lixynhay/AhMyth](https://github.com/lixynhay/AhMyth)
+2. 🚀 Published release [FlopKernel v14 — Critical FS Compatibility Fix (EROFS, SquashFS)](https://github.com/lixynhay/flop_trinket-mi_kernel/releases/tag/v14-nethunter-beta) in [lixynhay/flop_trinket-mi_kernel](https://github.com/lixynhay/flop_trinket-mi_kernel)
 <!--END_SECTION:activity-->
 
 <p align="center">
