@@ -127,8 +127,8 @@ Fork — Android remote administration tool, server rewritten from scratch.
 <sub>written by [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme) every hour — issues, pull requests, comments and releases from all repos</sub>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#9](https://github.com/lixynhay/codex-eco/pull/9) in [lixynhay/codex-eco](https://github.com/lixynhay/codex-eco)
-2. 🎉 Merged PR [#8](https://github.com/lixynhay/codex-eco/pull/8) in [lixynhay/codex-eco](https://github.com/lixynhay/codex-eco)
+1. 🎉 Merged PR [#12](https://github.com/lixynhay/codex-eco/pull/12) in [lixynhay/codex-eco](https://github.com/lixynhay/codex-eco)
+2. 💪 Opened PR [#12](https://github.com/lixynhay/codex-eco/pull/12) in [lixynhay/codex-eco](https://github.com/lixynhay/codex-eco)
 <!--END_SECTION:activity-->
 
 <p align="center">
