@@ -127,8 +127,8 @@ Fork — Android remote administration tool, server rewritten from scratch.
 <sub>written by [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme) every hour — issues, pull requests, comments and releases from all repos</sub>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#23521](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/23521) in [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
-2. 🚀 Published release [AhMyth v2.0.0 — Tauri 2 rewrite](https://github.com/lixynhay/AhMyth/releases/tag/v2.0.0) in [lixynhay/AhMyth](https://github.com/lixynhay/AhMyth)
+1. 💪 Opened PR [#9](https://github.com/lixynhay/codex-eco/pull/9) in [lixynhay/codex-eco](https://github.com/lixynhay/codex-eco)
+2. 🎉 Merged PR [#8](https://github.com/lixynhay/codex-eco/pull/8) in [lixynhay/codex-eco](https://github.com/lixynhay/codex-eco)
 <!--END_SECTION:activity-->
 
 <p align="center">
